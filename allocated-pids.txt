@@ -787,3 +787,14 @@ PID    | Product name
 0x830B | M5STACK DinMeter - Micropython/CircuitPython
 0x830C | M5STACK DinMeter - UF2 Bootloader
 0x830D | Soundskrit Firefly
+0x830E | 42WE - INMD1
+0x830F | 42WE - INMD10
+0x8310 | 42WE - INMD100
+0x8311 | 42WE - INMD200
+0x8312 | 42WE - INMG5
+0x8313 | 42WE - INMG10
+0x8314 | 42WE - INMG15
+0x8315 | 42WE - INTR
+0x8316 | 42WE - INTTR8000
+0x8317 | 42WE - PVOne
+0x8318 | 42WE - PVTracer
